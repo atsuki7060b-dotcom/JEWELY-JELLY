@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="jp">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="../reset.css">
+    <link rel="stylesheet" href="../CSS/contact.css">
+    <script src="../JS/contact.js" defer></script>
+    <title>お問い合わせ</title>
+</head>
+<body>
+    <!--ヘッダー-->
+    <header>
+        <h1>
+            <a href="index.html" class="logo"><img src="../img/logo.png" alt="JEWELRY JELLYのロゴ"></a>
+        </h1>
+        <button id="btn">☀️/🌙</button>
+        <p class="care">※注意・このサイトは偽物です。この店舗は実在しません</p>
+        <ul>
+            <li><a href="index.html">ホーム</a></li>
+            <li><a href="menu.html">メニュー</a></li>
+            <li><a href="shop.html">店舗情報</a></li>
+            <li><a href="contact.html">お問い合わせ</a></li>
+        </ul>
+    </header>
+    <!--ローディング画面-->
+    <div id="loading">
+        <p>loading...</p>
+        <div id="loading-screen-right"></div>
+        <div id="loading-screen-left"></div>
+    </div>
+    <!--セクション（お問い合わせ）-->
+    <section class="main-section">
+        <div class="section-content">
+            <div class="section-head">
+                <h2>お問い合わせ</h2>
+            </div>
+                <main class="lower-main">
+        <div class="lower-heading-group">
+            <h2>お問い合わせ</h2>
+            <p>ご不明点等あれば気軽にお問い合わせください。</p>
+        </div>
+        <form class="form-box" action="https://api.staticforms.xyz/submit" method="post">
+            <input type="hidden" name="accessKey" value="sf_b0b523968e9db309ff2d0fa0">
+            <input type="hidden" name="redirectTo" value="https://www.sus.ac.jp/">
+            <div class="form-item">
+                <label>お名前</label>
+                <input type="text" name="name" placeholder="例）山田 太郎">
+            </div>
+            <div class="form-item">
+                <label>メールアドレス</label>
+                <input type="email" name="email" placeholder="例）example@example.com">
+            </div>
+            <div class="form-item">
+                <label>お問い合わせ内容</label>
+                <textarea rows="7" name="message" placeholder="お問い合わせ内容をご入力ください"></textarea>
+            </div>
+            <div class="form-item">
+                <button type="submit">送信する</button>
+            </div>
+        </form>
+    </main>
+        </div>
+    </section>
+</body>
+</html>

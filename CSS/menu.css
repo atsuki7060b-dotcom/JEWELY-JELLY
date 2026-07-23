@@ -1,0 +1,129 @@
+@charset "utf-8";
+body{
+    background-color:lightgoldenrodyellow;
+    transition:0.5s;
+}
+/*ダークモード*/
+.dark{
+    background-color:black;
+    color:whitesmoke;
+}
+/*ヘッダー*/
+header{
+    padding:10px 40px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    .logo{
+        display:block;
+          max-width:70px;
+        aspect-ratio:1/1;
+        object-fit:cover;
+    }
+    #btn{
+        background:aqua;
+        padding:1rem;
+        margin-bottom:2rem;
+        font-size:1rem;
+        border-radius:8px;
+        border:0;
+        cursor:pointer;
+    }
+    .care{
+        font-size:20px;
+        font-weight:400;
+        margin-top:20px;
+        color:red;
+    }
+    ul{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            gap:50px;
+        }
+        a{
+            font-size:14px;
+            font-weight:700;
+            &:hover{
+                color:orangered;
+                text-decoration:underline;
+            }
+        }
+}
+/*セクション（メニュー）*/
+.section-head{
+    text-align:center;
+    margin:0 0 60px;
+    h2{
+        color:orangered;
+        font-size:40px;
+        font-weight:700;
+    }
+    &::after{
+        content:"";
+        display:block;
+        width:40px;
+        height:4px;
+        background-color:orangered;
+        border-radius:4px;
+        margin:30px auto 0;
+    }
+}
+.menu-list{
+    display:grid;
+    grid-template-columns:1fr 1fr 1fr 1fr;
+    gap:20px;
+}
+.menu-card{
+    padding:10px;
+    background-color:#fff;
+    border-radius:20px;
+    display:grid;
+    gap:5px;
+    img{
+        width:100%;
+        aspect-ratio:4/3;
+        object-fit:cover;
+        border-radius:12px;
+    }
+    .name{
+        font-size:14px;
+        color:black;
+    }
+    .price{
+        font-size:14px;
+        font-weight:700;
+        line-height:1;
+        letter-spacing:0;
+        text-align:right;
+        color:black;
+    }
+}
+/*ローディング画面*/
+#loading{
+    background-color:lightgrey;
+    position:fixed;
+    z-index:9999;
+    inset:0;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    place-items:center;
+}
+#loading-screen-right{
+    background-color:lightblue;
+    position:fixed;
+    inset:0;
+    z-index:9998;
+    translate:-80vh 0;
+}
+#loading-screen-left{
+    background-color:lightblue;
+    position:fixed;
+    inset:0;
+    z-index:9998;
+    translate:80vh 0;
+}
+#loading p{
+    font-size:2rem;
+    font-family:var(--oswald-font);
+}
